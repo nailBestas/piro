@@ -1,0 +1,14 @@
+artifact_uri: file:///home/piro/piro/foundation/mlruns/0/2fb714f1c8f64ea591593f5ae7a9845a/artifacts
+end_time: 1763935187486
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2fb714f1c8f64ea591593f5ae7a9845a
+run_name: linear_algebra_foundation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763935187480
+status: 4
+tags: []
+user_id: piro
