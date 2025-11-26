@@ -3,7 +3,7 @@ import torch
 import torch.nn as nn
 import time
 import mlflow  # ✅ BUNU EKLEDİK!
-from debugging_tools import Debugger, start_mlflow_run, CostTracker
+from src.utils.debugging_tools import Debugger, start_mlflow_run, CostTracker
 
 class LinearLayer(nn.Module):
     def __init__(self, input_dim, output_dim):
